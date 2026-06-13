@@ -1,0 +1,4 @@
+metrics.to_csv(
+    "../data/processed/performance_metrics.csv",
+    index=False
+)
